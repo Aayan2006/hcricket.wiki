@@ -18,7 +18,7 @@ So, anyone can play cricket, it doesn’t matter as long as they know the rules.
 
 So, this is section is everything you need to know to bat. So, to begin with the basics, we need to know everything about the runs you can score. Well, to begin with there are 1 run hits, 2 run hits,3 run hits ,4 run hits, and 6 run hits. However, the batsman can get more or extra runs, if the batsman runs and another teammate runs (which stays on the other wicket). There is no limit to how many runs you can run but it is really hard to run more than 4 runs in a cricket game. There is one tale a scarcely believed one, a long time ago there was a match at a stadium with a tree in it and a batsman went up to bat and hit it and it landed in the tree where the ball was lost to the fielders. The batsman started running and scored a whopping total of 286 runs in one bowl!!!! They finally got the ball down after getting an axe. Meanwhile, back to our topic, the batsman can also get out, and this paragraph is also going to tell you about that. There are many different ways that a batsman can get out. The batsman can get out by if the bowler throws the ball and the batsman misses and the ball hits the wicket. Another way is if the fielder for the opposing team manages to get the ball to the wicket while the batsman is running. Lastly the batsman has to hit the ball and fielder has to directly catch in mid-air.   
 
- ### Famous players
+### Famous players
  Sachin Tendulkar (India international team)
 Born- April 23,1973
 
