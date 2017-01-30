@@ -44,7 +44,7 @@ Yuvraj Singh (India international team)
 Born- December 12,1981
 What part he plays: batsman, bowler
 
-### T20, ODI, and Test cricket
+### T20, ODI
 
 Have you ever heard of the T20 world cup? Have you ever heard of ODI? Have you ever heard of Test Cricket? Perhaps you have, perhaps you haven’t. Well listen up, they are all different formats in cricket .
 ODI.
@@ -56,7 +56,7 @@ So, I see you want to know about the formats. This part is about the ODI league.
 
 This part is about T-20 cricket. In this game, you get 20 overs instead of 50 overs. This is one of the shortest games in cricket. The team with the highest runs wins. A run is practically a point that is scored for a team.
 
-### Types of bowlers
+### Types of Bowlers
 
 There are three types of bowlers. There are swing, pace ,and slow bowlers. A swing bowler throws the ball to make it move into a curved path. A pace bowler throws the ball at a really fast to the batsman out and the slow bowler throws very slow at 90 to 110 miles per hour.
 
